@@ -47,7 +47,7 @@
 ### Exception Handling
 -   #### [Exception Handling in Python](ExceptionHandling.ipynb)
 ### Collections
--   #### [Introduction to List](list.ipynb)
+-   #### [Introduction to List](collection/list.ipynb)
 -   #### [Introduction to Iterator](/Users/kkumar/Documents/GitHub/PythonPractice/iterator/iterator.ipynb)
 -   #### [Introduction to Set](collection/Set.ipynb)
 -   #### [Introduction to Tuple ](Tuples.ipynb)
