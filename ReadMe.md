@@ -53,3 +53,4 @@
 -   #### [Introduction to Tuple ](collection/Tuples.ipynb)
 -   #### [sort ans Sorted()](collection/sort.ipynb)
 -   #### [Introduction to Dictionary](collection/dictionary.ipynb)
+-   #### [Introduction to Tuple ](collection/NamedTuple.ipynb)
