@@ -43,7 +43,7 @@
 
 ### Python Descriptor
 -   #### [Python Descriptor](Descriptors/PythonDescriptors.ipynb)
--   #### [Python Iterables and Iterator](collections/PythonIterables.md)
+-   #### [Python Iterables and Iterator](collection/PythonIterables.md)
 
 ### Exception Handling
 -   #### [Exception Handling in Python](ExceptionHandling.ipynb)
